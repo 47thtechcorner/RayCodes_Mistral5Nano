@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://youtu.be/OKB9WRboKIc">
-    <img src="https://img.youtube.com/vi/OKB9WRboKIc/0.jpg" alt="Mistral 5 Nano Dropped: 95B AI on 4GB VRAM?! Extreme 1-Bit Test">
+  <a href="https://youtu.be/xo7-b7I3qgs">
+    <img src="https://img.youtube.com/vi/xo7-b7I3qgs/0.jpg" alt="Mistral 5 Nano Dropped: 95B AI on 4GB VRAM?! Extreme 1-Bit Test">
   </a>
-  <h3>📺 <a href="https://youtu.be/OKB9WRboKIc">Watch the full tutorial on YouTube</a></h3>
+  <h3>📺 <a href="https://youtu.be/xo7-b7I3qgs">Watch the full tutorial on YouTube</a></h3>
 </div>
 
 # Mistral 5 Nano (NemoChonk 95B-A7B) Local AI Pipeline
