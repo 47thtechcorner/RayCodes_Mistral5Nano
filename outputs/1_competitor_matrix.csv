@@ -1,0 +1,4 @@
+Project,Architecture,Search_Tools,Local_LLM_Ready,License
+LangChain Open Deep Research,LangGraph Multi-Agent State Graph,Tavily / DuckDuckGo / MCP,Yes (OpenAI-compatible endpoint),MIT
+GPT-Researcher,Planner-Executor-Publisher Pipeline,Tavily / SearxNG / Local Docs,Yes (Ollama / llama.cpp),Apache-2.0
+
